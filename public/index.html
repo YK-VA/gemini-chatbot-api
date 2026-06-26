@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>✨ Gemini AI Chatbot ✨</title>
+  <!-- Mengimpor Font Modern dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Efek background hiasan bercahaya -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="container">
+    <!-- Header Chatbot -->
+    <header class="chat-header">
+      <div class="bot-info">
+        <div class="avatar">🤖</div>
+        <div class="status-details">
+          <h2>Gemini Assistant</h2>
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span class="status-text">Online & Siap Melucu ⚡</span>
+          </div>
+        </div>
+      </div>
+      <!-- Tombol Toggle Tema -->
+      <button id="theme-toggle" class="theme-toggle-btn" aria-label="Ganti Tema">
+        <span class="toggle-icon">🌙</span>
+      </button>
+    </header>
+
+    <!-- Box Percakapan -->
+    <div id="chat-box" class="chat-box">
+      <!-- Pesan sambutan awal -->
+      <div class="message-wrapper system-message">
+        <div class="message bot">
+          Halo sahabatku! 🤩 Saya assistant pribadimu yang super ceria dan suka melucu. Ada yang bisa saya bantu hari ini? Jangan ragu buat tanya apa saja ya! 🚀✨
+        </div>
+      </div>
+    </div>
+
+    <!-- Form Input Chat -->
+    <form id="chat-form" class="chat-form">
+      <input 
+        type="text" 
+        id="user-input" 
+        placeholder="Ketik pesan serumu di sini... 💬" 
+        autocomplete="off" 
+        required 
+      />
+      <button type="submit" id="send-btn">
+        <span>Kirim</span>
+        <span class="send-icon">🚀</span>
+      </button>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
